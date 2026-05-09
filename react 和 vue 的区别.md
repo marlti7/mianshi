@@ -36,4 +36,4 @@
 
 - react 需要前端做更多 useMemo,react.memo,useCallback
 - vue 需要做的优化很少
-- vue性能要比react好（dom diff算法有差异 vue是双向链表，边对比，边更新DOM； react是patch diff单向链表，统一操作批量更新DOM）
+- vue性能要比react好
